@@ -25,7 +25,7 @@ O = openbaar
 | [Deelnemer](https://www.wikixl.nl/wiki/hora/index.php/Deelnemer)                                  | Persons                 | MHH |
 | [Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Leermateriaal)                              | x                       |     |
 | [Leeractiviteit](https://www.wikixl.nl/wiki/hora/index.php/Leeractiviteit)                             | x                       |     |
-| *Nieuwsfeeds*                                | NewsFeeds               | LLO |
+| *Nieuwsfeeds*                                | [NewsFeeds](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/news-feeds)               | LLO |
 | [Beoordelaar   / Medewerker](https://www.wikixl.nl/wiki/hora/index.php/Medewerker)                 | [Persons](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/persons)                 | MHH |
 | [Toetsresultaat](https://www.wikixl.nl/wiki/hora/index.php/Toetsresultaat)                             | [TestResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/test-results)             | LHM |
 | [Toetsactiviteit](https://www.wikixl.nl/wiki/hora/index.php/Toetsactiviteit)                 | x                       |     |
