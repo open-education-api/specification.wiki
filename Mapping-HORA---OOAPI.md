@@ -46,7 +46,7 @@ O = openbaar
 | [Gebouw](https://www.wikixl.nl/wiki/hora/index.php/Gebouw)                                     | [Buildings](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/buildings)               | MML |
 | Datum en   tijd van toetsen                | x                       |     |
 | Beschikbaarheid   medewerkers              | x                       |     |
-| [Rooster](https://www.wikixl.nl/wiki/hora/index.php/Rooster)                                    | Schedules               | HML |
+| [Rooster](https://www.wikixl.nl/wiki/hora/index.php/Rooster)                                    | [Schedules](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/schedules)               | HML |
 | Bedrijfsgegevens                           | x                       |     |
 | [Stage/afstudeerorganisatie](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeerorganisatie)                 | x                       |     |
 | [Stage/afstudeeropdracht](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeeropdracht)                    | x                       |     |
