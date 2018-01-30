@@ -30,7 +30,7 @@ O = openbaar
 | [Toetsresultaat](https://www.wikixl.nl/wiki/hora/index.php/Toetsresultaat)                             | [TestResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/test-results)             | LHM |
 | [Toetsactiviteit](https://www.wikixl.nl/wiki/hora/index.php/Toetsactiviteit)                 | x                       |     |
 | [Beoordeelde   werkstukken / Werkproduct](https://www.wikixl.nl/wiki/hora/index.php/Werkproduct)    | x                       |     |
-| [Resultaat](https://www.wikixl.nl/wiki/hora/index.php/Resultaat)                                  | [CourseResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/course-results)           | LHM |
+| [Onderwijseenheidresultaat](https://www.wikixl.nl/wiki/hora/index.php/Onderwijseenheidresultaat)                                  | [CourseResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/course-results)           | LHM |
 | [Toetsmateriaal](https://www.wikixl.nl/wiki/hora/index.php/Toetsmateriaal)                             | x                       |     |
 | [Inschrijving](https://www.wikixl.nl/wiki/hora/index.php/Inschrijving)                               | Persons + CourseGroups? | MHH |
 | Cijferlijst                                | [CourseResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/course-results)           | LHM |
