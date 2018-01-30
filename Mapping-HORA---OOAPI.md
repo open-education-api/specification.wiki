@@ -56,7 +56,7 @@ O = openbaar
 | Stagecontracten                            | x                       |     |
 | Portfolio                                  | x                       |     |
 | Content / Onderwijsmateriaal               | x                       |     |
-| Leermateriaal                              | x                       |     |
+| [Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Leermateriaal)                              | x                       |     |
 | Metadatering   leermateriaal               | x                       |     |
 | Zoekquery                                  | x                       |     |
 | URL-resultaatset                           | x                       |     |
