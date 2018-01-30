@@ -33,8 +33,6 @@ O = openbaar
 | [Resultaat](https://www.wikixl.nl/wiki/hora/index.php/Resultaat)                                  | [CourseResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/course-results)           | LHM |
 | [Toetsmateriaal](https://www.wikixl.nl/wiki/hora/index.php/Toetsmateriaal)                             | x                       |     |
 | [Inschrijving](https://www.wikixl.nl/wiki/hora/index.php/Inschrijving)                               | Persons + CourseGroups? | MHH |
-| Beoordeelde   documenten                   | x                       |     |
-| Diploma / Waardedocument                   | x                       |     |
 | Cijferlijst                                | [CourseResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/course-results)           | LHM |
 | Studievoortgang                            | x                       |     |
 | Tentamenresultaten                         | TestResults             | LHM |
