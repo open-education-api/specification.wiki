@@ -43,7 +43,7 @@ O = openbaar
 | [Inzetplanning](https://www.wikixl.nl/wiki/hora/index.php/Inzetplanning)                              | x                       |     |
 | Beschikbaarheid   ruimtes en voorzieningen | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
 | Reserveringen   ruimtes en voorzieningen   | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
-| [Gebouw](https://www.wikixl.nl/wiki/hora/index.php/Gebouw)                                     | Buildings               | MML |
+| [Gebouw](https://www.wikixl.nl/wiki/hora/index.php/Gebouw)                                     | [Buildings](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/buildings)               | MML |
 | Datum en   tijd van toetsen                | x                       |     |
 | Beschikbaarheid   medewerkers              | x                       |     |
 | [Rooster](https://www.wikixl.nl/wiki/hora/index.php/Rooster)                                    | Schedules               | HML |
