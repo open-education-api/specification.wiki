@@ -43,7 +43,7 @@ O = openbaar
 | Tentamenresultaten                         | TestResults             | LHM |
 | Cursusinformatie                           | Courses                 | MHO |
 | Evenement                                  | NewsItems               | LLO |
-| Inzetplanning                              | x                       |     |
+| [Inzetplanning](https://www.wikixl.nl/wiki/hora/index.php/Inzetplanning)                              | x                       |     |
 | Beschikbaarheid   ruimtes en voorzieningen | Rooms                   | MLM |
 | Reserveringen   ruimtes en voorzieningen   | Rooms                   | MLM |
 | [Gebouw](https://www.wikixl.nl/wiki/hora/index.php/Gebouw)                                     | Buildings               | MML |
