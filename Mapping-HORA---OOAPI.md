@@ -52,12 +52,12 @@ Om zicht te krijgen op de BIV classificering van de OOAPI endpoints is er gekoze
 | Beoordeelde   portfolio's                  | x                       |     |
 | Voortgang                                  | x                       |     |
 | Leeractiviteit-events                      | x                       |     |
-| Learning   analytics rapportage            | x                       |     |
+| *Learning analytics rapportage*            | x                       |     |
 | Credits                                    | Courses                 | MHO |
 | Agenda                                     | x                       |     |
 | Voice                                      | x                       |     |
 | Nieuws-item                                | NewsItems               | LLO |
 | Video-conference                           | x                       |     |
-| Metadatering   video                       | x                       |     |
+| *Metadatering video*                       | x                       |     |
 | *2d en 3d   vormen en animaties*           | x                       |     |
 | Video                                      | x                       |     |
