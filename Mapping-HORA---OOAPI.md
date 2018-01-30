@@ -24,7 +24,7 @@ O = openbaar
 | [Lesgroep](https://www.wikixl.nl/wiki/hora/index.php/Lesgroep)                                   | CourseGroups?           | MHO |
 | [Deelnemer](https://www.wikixl.nl/wiki/hora/index.php/Deelnemer)                                  | Persons                 | MHH |
 | Leermateriaal                              | x                       |     |
-| Leeractiviteit                             | x                       |     |
+| [Leeractiviteit](https://www.wikixl.nl/wiki/hora/index.php/Leeractiviteit)                             | x                       |     |
 | Leeractiviteitevent                        | x                       |     |
 | Context                                    | Persons + CourseGroups? | MHH |
 | Groepen                                    | x         | MHO |
