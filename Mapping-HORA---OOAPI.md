@@ -50,7 +50,7 @@ O = openbaar
 | [Gebouw](https://www.wikixl.nl/wiki/hora/index.php/Gebouw)                                     | Buildings               | MML |
 | Datum en   tijd van toetsen                | x                       |     |
 | Beschikbaarheid   medewerkers              | x                       |     |
-| Rooster                                    | Schedules               | HML |
+| [Rooster](https://www.wikixl.nl/wiki/hora/index.php/Rooster)                                    | Schedules               | HML |
 | Bedrijfsgegevens                           | x                       |     |
 | Stage/afstudeerorganisatie                 | x                       |     |
 | Stage/afstudeeropdracht                    | x                       |     |
