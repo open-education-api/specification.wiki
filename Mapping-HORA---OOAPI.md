@@ -16,14 +16,14 @@ O = openbaar
 |--------------------------------------------|-------------------------|-----|
 | HORA                                       | OOAPI                   | BIV |
 | [Leergroep](https://www.wikixl.nl/wiki/hora/index.php/Leergroep)                                 | x            | MHO |
-| [Minor](https://www.wikixl.nl/wiki/hora/index.php/Minor)                                      | CourseGroups            | MHO |
+| [Minor](https://www.wikixl.nl/wiki/hora/index.php/Minor)                                      | [CourseGroups](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/course-groups)            | MHO |
 | Organisatie   (onderdeel)                  | Faculties               | LLL |
 | [Onderwijseenheid](https://www.wikixl.nl/wiki/hora/index.php/Onderwijseenheid)                           | Courses                 | MHO |
 | [Onderwijsprogramma](https://www.wikixl.nl/wiki/hora/index.php/Onderwijsprogramma)                         | EducationalPlans        | MHL |
 | [Opleiding](https://www.wikixl.nl/wiki/hora/index.php/Opleiding)                                  | EducationalDepartments  | MHO |
 | [Lesgroep](https://www.wikixl.nl/wiki/hora/index.php/Lesgroep)                                   | CourseGroups?           | MHO |
 | [Deelnemer](https://www.wikixl.nl/wiki/hora/index.php/Deelnemer)                                  | Persons                 | MHH |
-| [Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Leermateriaal)                              | x                       |     |
+| Leermateriaal                              | x                       |     |
 | [Leeractiviteit](https://www.wikixl.nl/wiki/hora/index.php/Leeractiviteit)                             | x                       |     |
 | Leeractiviteitevent                        | x                       |     |
 | Context                                    | Persons + CourseGroups? | MHH |
