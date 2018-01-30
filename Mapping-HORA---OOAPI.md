@@ -51,7 +51,7 @@ O = openbaar
 | Beschikbaarheid   medewerkers              | x                       |     |
 | [Rooster](https://www.wikixl.nl/wiki/hora/index.php/Rooster)                                    | Schedules               | HML |
 | Bedrijfsgegevens                           | x                       |     |
-| Stage/afstudeerorganisatie                 | x                       |     |
+| [Stage/afstudeerorganisatie](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeerorganisatie)                 | x                       |     |
 | Stage/afstudeeropdracht                    | x                       |     |
 | Stagecontracten                            | x                       |     |
 | Portfolio                                  | x                       |     |
