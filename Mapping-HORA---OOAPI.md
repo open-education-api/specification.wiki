@@ -39,7 +39,7 @@ O = openbaar
 | Studievoortgang                            | x                       |     |
 | Tentamenresultaten                         | TestResults             | LHM |
 | Cursusinformatie                           | Courses                 | MHO |
-| Evenement                                  | NewsItems               | LLO |
+| Evenement                                  | [NewsItems](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/news-items)               | LLO |
 | [Inzetplanning](https://www.wikixl.nl/wiki/hora/index.php/Inzetplanning)                              | x                       |     |
 | Beschikbaarheid   ruimtes en voorzieningen | Rooms                   | MLM |
 | Reserveringen   ruimtes en voorzieningen   | Rooms                   | MLM |
