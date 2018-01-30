@@ -29,7 +29,7 @@ O = openbaar
 | *Context*                                    | Persons + CourseGroups? | MHH |
 | *Nieuwsfeeds*                                | NewsFeeds               | LLO |
 | *LA-rapportage*                              | x                       |     |
-| [Beoordelaar   / Medewerker](https://www.wikixl.nl/wiki/hora/index.php/Medewerker)                 | Persons                 | MHH |
+| [Beoordelaar   / Medewerker](https://www.wikixl.nl/wiki/hora/index.php/Medewerker)                 | [Persons](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/persons)                 | MHH |
 | [Toetsresultaat](https://www.wikixl.nl/wiki/hora/index.php/Toetsresultaat)                             | [TestResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/test-results)             | LHM |
 | Tijdstip   toetsactiviteit                 | x                       |     |
 | Beoordeelde   werkstukken / Werkproduct    | x                       |     |
