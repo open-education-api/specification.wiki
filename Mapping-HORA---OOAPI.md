@@ -18,7 +18,7 @@ O = openbaar
 | [Leergroep](https://www.wikixl.nl/wiki/hora/index.php/Leergroep)                                 | x            | MHO |
 | [Minor](https://www.wikixl.nl/wiki/hora/index.php/Minor)                                      | [CourseGroups](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/course-groups)            | MHO |
 | [Organisatie (onderdeel)](https://www.wikixl.nl/wiki/hora/index.php/Organisatieonderdeel)                  | [Faculties](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/faculties)               | LLL |
-| [Onderwijseenheid](https://www.wikixl.nl/wiki/hora/index.php/Onderwijseenheid)                           | Courses                 | MHO |
+| [Onderwijseenheid](https://www.wikixl.nl/wiki/hora/index.php/Onderwijseenheid)                           | [Courses](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/courses)                 | MHO |
 | [Onderwijsprogramma](https://www.wikixl.nl/wiki/hora/index.php/Onderwijsprogramma)                         | EducationalPlans        | MHL |
 | [Opleiding](https://www.wikixl.nl/wiki/hora/index.php/Opleiding)                                  | EducationalDepartments  | MHO |
 | [Lesgroep](https://www.wikixl.nl/wiki/hora/index.php/Lesgroep)                                   | x           | MHO |
