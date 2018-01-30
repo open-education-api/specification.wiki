@@ -7,9 +7,9 @@ Integriteit
 Vertrouwelijkheid
 
 De legenda voor de BIV classificering is:
-H = hoog
-M = midden
-L = laag
+H = hoog,
+M = midden,
+L = laag,
 O = openbaar  
 
 | Gegeven   / HORA                           |                         | Security |
