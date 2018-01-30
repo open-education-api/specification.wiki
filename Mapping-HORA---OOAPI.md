@@ -34,7 +34,7 @@ O = openbaar
 | Toetsresultaat                             | TestResults             | LHM |
 | Tijdstip   toetsactiviteit                 | x                       |     |
 | Beoordeelde   werkstukken / Werkproduct    | x                       |     |
-| Resultaat                                  | CourseResults           | LHM |
+| [Resultaat](https://www.wikixl.nl/wiki/hora/index.php/Resultaat)                                  | CourseResults           | LHM |
 | Toetsmateriaal                             | x                       |     |
 | Inschrijving                               | Persons + CourseGroups? | MHH |
 | Beoordeelde   documenten                   | x                       |     |
