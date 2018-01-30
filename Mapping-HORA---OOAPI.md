@@ -21,7 +21,7 @@ O = openbaar
 | [Onderwijseenheid](https://www.wikixl.nl/wiki/hora/index.php/Onderwijseenheid)                           | Courses                 | MHO |
 | [Onderwijsprogramma](https://www.wikixl.nl/wiki/hora/index.php/Onderwijsprogramma)                         | EducationalPlans        | MHL |
 | [Opleiding](https://www.wikixl.nl/wiki/hora/index.php/Opleiding)                                  | EducationalDepartments  | MHO |
-| Lesgroep                                   | CourseGroups?           | MHO |
+| [Lesgroep](https://www.wikixl.nl/wiki/hora/index.php/Lesgroep)                                   | CourseGroups?           | MHO |
 | Deelnemer                                  | Persons                 | MHH |
 | Leermateriaal                              | x                       |     |
 | Leeractiviteit                             | x                       |     |
