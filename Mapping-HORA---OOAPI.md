@@ -20,7 +20,7 @@ O = openbaar
 | [Organisatie (onderdeel)](https://www.wikixl.nl/wiki/hora/index.php/Organisatieonderdeel)                  | [Faculties](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/faculties)               | LLL |
 | [Onderwijseenheid](https://www.wikixl.nl/wiki/hora/index.php/Onderwijseenheid)                           | [Courses](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/courses)                 | MHO |
 | [Onderwijsprogramma](https://www.wikixl.nl/wiki/hora/index.php/Onderwijsprogramma)                         | [EducationalPlans](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/educational-plans)        | MHL |
-| [Opleiding](https://www.wikixl.nl/wiki/hora/index.php/Opleiding)                                  | EducationalDepartments  | MHO |
+| [Opleiding](https://www.wikixl.nl/wiki/hora/index.php/Opleiding)                                  | [EducationalDepartments](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/educational-departments)  | MHO |
 | [Lesgroep](https://www.wikixl.nl/wiki/hora/index.php/Lesgroep)                                   | x           | MHO |
 | [Deelnemer](https://www.wikixl.nl/wiki/hora/index.php/Deelnemer)                                  | Persons                 | MHH |
 | [Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Leermateriaal)                              | x                       |     |
