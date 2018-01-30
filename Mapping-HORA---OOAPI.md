@@ -18,7 +18,7 @@ O = openbaar
 | [Leergroep](https://www.wikixl.nl/wiki/hora/index.php/Leergroep)                                 | CourseGoups?            | MHO |
 | [Minor](https://www.wikixl.nl/wiki/hora/index.php/Minor)                                      | CourseGroups            | MHO |
 | Organisatie   (onderdeel)                  | Faculties               | LLL |
-| Onderwijseenheid                           | Courses                 | MHO |
+| [Onderwijseenheid](https://www.wikixl.nl/wiki/hora/index.php/Onderwijseenheid)                           | Courses                 | MHO |
 | Onderwijsprogramma                         | EducationalPlans        | MHL |
 | Opleiding                                  | EducationalDepartments  | MHO |
 | Lesgroep                                   | CourseGroups?           | MHO |
