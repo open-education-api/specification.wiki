@@ -1,5 +1,17 @@
 Om zicht te krijgen op de BIV classificering van de OOAPI endpoints is er gekozen om gebruik te maken van de kennis die reeds voorhanden is binnen de HORA. Om dit mogelijk te maken is er een vergelijking gemaakt tussen de OOAPI en de HORA bedrfijsobjecten. Vervolgens kan de BIV classificatie van het HORA object ook worden toegepast op het OOAPI endpoint.
 
+
+De BIV classificering is altijd drie-delig
+Beschikbaarheid
+Integriteit
+Vertrouwelijkheid
+
+De legenda voor de BIV classificering is:
+H = hoog
+M = midden
+L = laag
+O = openbaar  
+
 | Gegeven   / HORA                           |                         | Security |
 |--------------------------------------------|-------------------------|-----|
 | HORA                                       | OOAPI                   | BIV |
