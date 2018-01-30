@@ -27,8 +27,8 @@ O = openbaar
 | [Leeractiviteit](https://www.wikixl.nl/wiki/hora/index.php/Leeractiviteit)                             | x                       |     |
 | *Leeractiviteitevent*                        | x                       |     |
 | *Context*                                    | Persons + CourseGroups? | MHH |
-| Nieuwsfeeds                                | NewsFeeds               | LLO |
-| LA-rapportage                              | x                       |     |
+| *Nieuwsfeeds*                                | NewsFeeds               | LLO |
+| *LA-rapportage*                              | x                       |     |
 | Beoordelaar   / Medewerker                 | Persons                 | MHH |
 | Toetsresultaat                             | TestResults             | LHM |
 | Tijdstip   toetsactiviteit                 | x                       |     |
