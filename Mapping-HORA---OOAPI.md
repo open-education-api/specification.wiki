@@ -36,7 +36,7 @@ O = openbaar
 | Beoordeelde   werkstukken / Werkproduct    | x                       |     |
 | [Resultaat](https://www.wikixl.nl/wiki/hora/index.php/Resultaat)                                  | CourseResults           | LHM |
 | [Toetsmateriaal](https://www.wikixl.nl/wiki/hora/index.php/Toetsmateriaal)                             | x                       |     |
-| Inschrijving                               | Persons + CourseGroups? | MHH |
+| [Inschrijving](https://www.wikixl.nl/wiki/hora/index.php/Inschrijving)                               | Persons + CourseGroups? | MHH |
 | Beoordeelde   documenten                   | x                       |     |
 | Diploma / Waardedocument                   | x                       |     |
 | Cijferlijst                                | CourseResults           | LHM |
