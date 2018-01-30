@@ -15,7 +15,7 @@ O = openbaar
 | Gegeven   / HORA                           |                         | Security |
 |--------------------------------------------|-------------------------|-----|
 | HORA                                       | OOAPI                   | BIV |
-| [Leergroep](https://www.wikixl.nl/wiki/hora/index.php/Leergroep)                                 | CourseGoups?            | MHO |
+| [Leergroep](https://www.wikixl.nl/wiki/hora/index.php/Leergroep)                                 | x            | MHO |
 | [Minor](https://www.wikixl.nl/wiki/hora/index.php/Minor)                                      | CourseGroups            | MHO |
 | Organisatie   (onderdeel)                  | Faculties               | LLL |
 | [Onderwijseenheid](https://www.wikixl.nl/wiki/hora/index.php/Onderwijseenheid)                           | Courses                 | MHO |
@@ -23,7 +23,7 @@ O = openbaar
 | [Opleiding](https://www.wikixl.nl/wiki/hora/index.php/Opleiding)                                  | EducationalDepartments  | MHO |
 | [Lesgroep](https://www.wikixl.nl/wiki/hora/index.php/Lesgroep)                                   | CourseGroups?           | MHO |
 | [Deelnemer](https://www.wikixl.nl/wiki/hora/index.php/Deelnemer)                                  | Persons                 | MHH |
-| [Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Leermateriaal)                              | x                       |     |
+| Leermateriaal                              | x                       |     |
 | Leeractiviteit                             | x                       |     |
 | Leeractiviteitevent                        | x                       |     |
 | Context                                    | Persons + CourseGroups? | MHH |
