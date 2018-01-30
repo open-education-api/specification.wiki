@@ -59,5 +59,5 @@ Om zicht te krijgen op de BIV classificering van de OOAPI endpoints is er gekoze
 | Nieuws-item                                | NewsItems               | LLO |
 | Video-conference                           | x                       |     |
 | Metadatering   video                       | x                       |     |
-| 2d en 3d   vormen en animaties             | x                       |     |
+| *2d en 3d   vormen en animaties*           | x                       |     |
 | Video                                      | x                       |     |
