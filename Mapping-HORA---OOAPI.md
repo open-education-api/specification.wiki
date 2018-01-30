@@ -30,7 +30,7 @@ O = openbaar
 | *Nieuwsfeeds*                                | NewsFeeds               | LLO |
 | *LA-rapportage*                              | x                       |     |
 | Beoordelaar   / Medewerker                 | Persons                 | MHH |
-| [Toetsresultaat](https://www.wikixl.nl/wiki/hora/index.php/Toetsresultaat)                             | TestResults             | LHM |
+| [Toetsresultaat](https://www.wikixl.nl/wiki/hora/index.php/Toetsresultaat)                             | [TestResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/test-results)             | LHM |
 | Tijdstip   toetsactiviteit                 | x                       |     |
 | Beoordeelde   werkstukken / Werkproduct    | x                       |     |
 | [Resultaat](https://www.wikixl.nl/wiki/hora/index.php/Resultaat)                                  | CourseResults           | LHM |
