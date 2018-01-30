@@ -27,7 +27,7 @@ O = openbaar
 | Leeractiviteit                             | x                       |     |
 | Leeractiviteitevent                        | x                       |     |
 | Context                                    | Persons + CourseGroups? | MHH |
-| Groepen                                    | CourseGroups?           | MHO |
+| Groepen                                    | x         | MHO |
 | Nieuwsfeeds                                | NewsFeeds               | LLO |
 | LA-rapportage                              | x                       |     |
 | Beoordelaar   / Medewerker                 | Persons                 | MHH |
