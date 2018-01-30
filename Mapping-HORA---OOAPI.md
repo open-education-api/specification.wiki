@@ -15,7 +15,7 @@ O = openbaar
 | Gegeven   / HORA                           |                         | Security |
 |--------------------------------------------|-------------------------|-----|
 | HORA                                       | OOAPI                   | BIV |
-| Leergroep                                  | CourseGoups?            | MHO |
+| [Leergroep](https://www.wikixl.nl/wiki/hora/index.php/Leergroep)                                 | CourseGoups?            | MHO |
 | Minor                                      | CourseGroups            | MHO |
 | Organisatie   (onderdeel)                  | Faculties               | LLL |
 | Onderwijseenheid                           | Courses                 | MHO |
