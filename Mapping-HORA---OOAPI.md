@@ -34,15 +34,13 @@ O = openbaar
 | [Toetsmateriaal](https://www.wikixl.nl/wiki/hora/index.php/Toetsmateriaal)                             | x                       |     |
 | [Inschrijving](https://www.wikixl.nl/wiki/hora/index.php/Inschrijving)                               | Persons + CourseGroups? | MHH |
 | Cijferlijst                                | [CourseResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/course-results)           | LHM |
-| Studievoortgang                            | x                       |     |
-| Tentamenresultaten                         | TestResults             | LHM |
-| Cursusinformatie                           | Courses                 | MHO |
+| [Toetsresultaten](https://www.wikixl.nl/wiki/hora/index.php/Toetsresultaat)                         | [TestResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/test-results)             | LHM |
 | Evenement                                  | [NewsItems](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/news-items)               | LLO |
 | [Inzetplanning](https://www.wikixl.nl/wiki/hora/index.php/Inzetplanning)                              | x                       |     |
 | Beschikbaarheid   ruimtes en voorzieningen | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
 | Reserveringen   ruimtes en voorzieningen   | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
 | [Gebouw](https://www.wikixl.nl/wiki/hora/index.php/Gebouw)                                     | [Buildings](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/buildings)               | MML |
-| Datum en   tijd van toetsen                | x                       |     |
+| [Toetsactiviteit](https://www.wikixl.nl/wiki/hora/index.php/Toetsactiviteit)              | x                       |     |
 | Beschikbaarheid   medewerkers              | x                       |     |
 | [Rooster](https://www.wikixl.nl/wiki/hora/index.php/Rooster)                                    | [Schedules](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/schedules)               | HML |
 | Bedrijfsgegevens                           | x                       |     |
