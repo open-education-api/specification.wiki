@@ -46,9 +46,9 @@ O = openbaar
 | Bedrijfsgegevens                           | x                       |     |
 | [Stage/afstudeerorganisatie](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeerorganisatie)                 | x                       |     |
 | [Stage/afstudeeropdracht](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeeropdracht)                    | x                       |     |
-| Stagecontracten                            | x                       |     |
+| [Stage/afstudeeractiviteit}(https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeeractiviteit)                            | x                       |     |
 | Portfolio                                  | x                       |     |
-| Content / Onderwijsmateriaal               | x                       |     |
+| [Content / Onderwijsmateriaal](https://www.wikixl.nl/wiki/hora/index.php/Onderwijsmateriaal)               | x                       |     |
 | [Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Leermateriaal)                              | x                       |     |
 | Metadatering   leermateriaal               | x                       |     |
 | Zoekquery                                  | x                       |     |
