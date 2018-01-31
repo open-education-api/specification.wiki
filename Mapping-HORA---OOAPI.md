@@ -41,23 +41,14 @@ O = openbaar
 | [Voorwerp](https://www.wikixl.nl/wiki/hora/index.php/Voorwerp)   | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
 | [Gebouw](https://www.wikixl.nl/wiki/hora/index.php/Gebouw)                                     | [Buildings](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/buildings)               | MML |
 | [Toetsactiviteit](https://www.wikixl.nl/wiki/hora/index.php/Toetsactiviteit)              | x                       |     |
-| Beschikbaarheid   medewerkers              | x                       |     |
 | [Rooster](https://www.wikixl.nl/wiki/hora/index.php/Rooster)                                    | [Schedules](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/schedules)               | HML |
-| Bedrijfsgegevens                           | x                       |     |
 | [Stage/afstudeerorganisatie](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeerorganisatie)                 | x                       |     |
 | [Stage/afstudeeropdracht](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeeropdracht)                    | x                       |     |
 | [Stage/afstudeeractiviteit}(https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeeractiviteit)                            | x                       |     |
-| Portfolio                                  | x                       |     |
 | [Content / Onderwijsmateriaal](https://www.wikixl.nl/wiki/hora/index.php/Onderwijsmateriaal)               | x                       |     |
 | [Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Leermateriaal)                              | x                       |     |
-| Metadatering   leermateriaal               | x                       |     |
-| Zoekquery                                  | x                       |     |
-| URL-resultaatset                           | x                       |     |
-| Beoordeelde   portfolio's                  | x                       |     |
-| Voortgang                                  | x                       |     |
-| Leeractiviteit-events                      | x                       |     |
+| *Leeractiviteit-events*                      | x                       |     |
 | *Learning analytics rapportage*            | x                       |     |
-| Credits                                    | Courses                 | MHO |
 | Agenda                                     | x                       |     |
 | Voice                                      | x                       |     |
 | Nieuws-item                                | NewsItems               | LLO |
