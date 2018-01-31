@@ -37,8 +37,8 @@ O = openbaar
 | [Toetsresultaten](https://www.wikixl.nl/wiki/hora/index.php/Toetsresultaat)                         | [TestResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/test-results)             | LHM |
 | Evenement                                  | [NewsItems](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/news-items)               | LLO |
 | [Inzetplanning](https://www.wikixl.nl/wiki/hora/index.php/Inzetplanning)                              | x                       |     |
-| Beschikbaarheid   ruimtes en voorzieningen | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
-| Reserveringen   ruimtes en voorzieningen   | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
+| [Ruimte](https://www.wikixl.nl/wiki/hora/index.php/Ruimte) | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
+| [Voorwerp](https://www.wikixl.nl/wiki/hora/index.php/Voorwerp)   | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
 | [Gebouw](https://www.wikixl.nl/wiki/hora/index.php/Gebouw)                                     | [Buildings](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/buildings)               | MML |
 | [Toetsactiviteit](https://www.wikixl.nl/wiki/hora/index.php/Toetsactiviteit)              | x                       |     |
 | Beschikbaarheid   medewerkers              | x                       |     |
