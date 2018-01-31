@@ -44,15 +44,9 @@ O = openbaar
 | [Rooster](https://www.wikixl.nl/wiki/hora/index.php/Rooster)                                    | [Schedules](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/schedules)               | HML |
 | [Stage/afstudeerorganisatie](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeerorganisatie)                 | x                       |     |
 | [Stage/afstudeeropdracht](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeeropdracht)                    | x                       |     |
-| [Stage/afstudeeractiviteit}(https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeeractiviteit)                            | x                       |     |
+| [Stage/afstudeeractiviteit](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeeractiviteit)                            | x                       |     |
 | [Content / Onderwijsmateriaal](https://www.wikixl.nl/wiki/hora/index.php/Onderwijsmateriaal)               | x                       |     |
 | [Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Leermateriaal)                              | x                       |     |
 | *Leeractiviteit-events*                      | x                       |     |
 | *Learning analytics rapportage*            | x                       |     |
-| Agenda                                     | x                       |     |
-| Voice                                      | x                       |     |
-| Nieuws-item                                | NewsItems               | LLO |
-| Video-conference                           | x                       |     |
-| *Metadatering video*                       | x                       |     |
-| *2d en 3d   vormen en animaties*           | x                       |     |
-| Video                                      | x                       |     |
+| *Nieuws-item*                                | [NewsItems](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/news-items)               | LLO |
