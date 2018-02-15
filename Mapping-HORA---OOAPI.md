@@ -1,4 +1,4 @@
-Om zicht te krijgen op de BIV classificering van de OOAPI endpoints is er gekozen om gebruik te maken van de kennis die reeds voorhanden is binnen de HORA. Om dit mogelijk te maken is er een vergelijking gemaakt tussen de OOAPI en de HORA bedrfijsobjecten. Vervolgens kan de BIV classificatie van het HORA object ook worden toegepast op het OOAPI endpoint.
+Om zicht te krijgen op de BIV classificering van de [OOAPI endpoints](https://rawgit.com/open-education-api/specification/v2/docs.html) is er gekozen om gebruik te maken van de kennis die reeds voorhanden is binnen de [HORA](https://www.wikixl.nl/wiki/hora/index.php/Hoofdpagina). Om dit mogelijk te maken is er een vergelijking gemaakt tussen de OOAPI en de HORA bedrfijsobjecten. Vervolgens kan de BIV classificatie van het HORA object ook worden toegepast op het OOAPI endpoint.
 
 
 De BIV classificering is altijd drie-delig
