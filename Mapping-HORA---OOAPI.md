@@ -24,29 +24,23 @@ O = openbaar
 | [Lesgroep](https://www.wikixl.nl/wiki/hora/index.php/Lesgroep)                                   | x           | MHO |
 | [Deelnemer](https://www.wikixl.nl/wiki/hora/index.php/Deelnemer)                                  | [Persons](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/persons)                 | MHH |
 | [Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Leermateriaal)                              | x                       | MML |
-| [Leeractiviteit](https://www.wikixl.nl/wiki/hora/index.php/Leeractiviteit)                             | x                       |     |
+| [Leeractiviteit](https://www.wikixl.nl/wiki/hora/index.php/Leeractiviteit)                             | x                       | MHL |
 | *Nieuwsfeeds*                                | [NewsFeeds](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/news-feeds)               | LLO |
 | [Beoordelaar   / Medewerker](https://www.wikixl.nl/wiki/hora/index.php/Medewerker)                 | [Persons](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/persons)                 | MHH |
 | [Toetsresultaat](https://www.wikixl.nl/wiki/hora/index.php/Toetsresultaat)                             | [TestResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/test-results)             | LHM |
-| [Toetsactiviteit](https://www.wikixl.nl/wiki/hora/index.php/Toetsactiviteit)                 | x                       |     |
-| [Beoordeelde   werkstukken / Werkproduct](https://www.wikixl.nl/wiki/hora/index.php/Werkproduct)    | x                       |     |
+| [Toetsactiviteit](https://www.wikixl.nl/wiki/hora/index.php/Toetsactiviteit)                 | x                       |    MHL |
+| [Beoordeelde   werkstukken / Werkproduct](https://www.wikixl.nl/wiki/hora/index.php/Werkproduct)    | x                       |  LHM   |
 | [Onderwijseenheidresultaat](https://www.wikixl.nl/wiki/hora/index.php/Onderwijseenheidresultaat)                                  | [CourseResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/course-results)           | LHM |
-| [Toetsmateriaal](https://www.wikixl.nl/wiki/hora/index.php/Toetsmateriaal)                             | x                       |     |
+| [Toetsmateriaal](https://www.wikixl.nl/wiki/hora/index.php/Toetsmateriaal)                             | x                       | HHH    |
 | [Inschrijving](https://www.wikixl.nl/wiki/hora/index.php/Inschrijving)                               | x | MHH |
-| *Cijferlijst*                                | [CourseResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/course-results)           | LHM |
 | [Toetsresultaten](https://www.wikixl.nl/wiki/hora/index.php/Toetsresultaat)                         | [TestResults](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/test-results)             | LHM |
 | Evenement                                  | [NewsItems](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/news-items)               | LLO |
-| [Inzetplanning](https://www.wikixl.nl/wiki/hora/index.php/Inzetplanning)                              | x                       |     |
+| [Inzetplanning](https://www.wikixl.nl/wiki/hora/index.php/Inzetplanning)                              | x                       |  LML   |
 | [Ruimte](https://www.wikixl.nl/wiki/hora/index.php/Ruimte) | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
 | [Voorwerp](https://www.wikixl.nl/wiki/hora/index.php/Voorwerp)   | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
 | [Gebouw](https://www.wikixl.nl/wiki/hora/index.php/Gebouw)                                     | [Buildings](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/buildings)               | MML |
-| [Toetsactiviteit](https://www.wikixl.nl/wiki/hora/index.php/Toetsactiviteit)              | x                       |     |
 | [Rooster](https://www.wikixl.nl/wiki/hora/index.php/Rooster)                                    | [Schedules](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/schedules)               | HML |
-| [Stage/afstudeerorganisatie](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeerorganisatie)                 | x                       |     |
-| [Stage/afstudeeropdracht](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeeropdracht)                    | x                       |     |
-| [Stage/afstudeeractiviteit](https://www.wikixl.nl/wiki/hora/index.php/Stage/afstudeeractiviteit)                            | x                       |     |
-| [Content / Onderwijsmateriaal](https://www.wikixl.nl/wiki/hora/index.php/Onderwijsmateriaal)               | x                       |     |
-| [Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Leermateriaal)                              | x                       |     |
-| *Leeractiviteit-events*                      | x                       |     |
+| [Content / Onderwijsmateriaal / Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Onderwijsmateriaal)               | x                       |   MML  |
+| *Leeractiviteit-events* e.g. xAPI                     | x                       |     |
 | *Learning analytics rapportage*            | x                       |     |
 | *Nieuws-item*                                | [NewsItems](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/news-items)               | LLO |
