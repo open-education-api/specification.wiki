@@ -44,3 +44,5 @@ O = openbaar
 | *Leeractiviteit-events* e.g. xAPI                     | x                       |  LML*   |
 | *Learning analytics rapportage*            | x                       |  MML*   |
 | *Nieuws-item*                                | [NewsItems](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/news-items)               | LLO |
+
+* Deze classificering is gedaan op basis van de analgie tussen een leer activiteit zonder toetsing (analyse van hoogover gegevens over een cursus die niet naar een persoon herleidbaar zijn)
