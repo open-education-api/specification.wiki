@@ -41,6 +41,6 @@ O = openbaar
 | [Gebouw](https://www.wikixl.nl/wiki/hora/index.php/Gebouw)                                     | [Buildings](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/buildings)               | MML |
 | [Rooster](https://www.wikixl.nl/wiki/hora/index.php/Rooster)                                    | [Schedules](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/schedules)               | HML |
 | [Content / Onderwijsmateriaal / Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Onderwijsmateriaal)               | x                       |   MML  |
-| *Leeractiviteit-events* e.g. xAPI                     | x                       |     |
-| *Learning analytics rapportage*            | x                       |     |
+| *Leeractiviteit-events* e.g. xAPI                     | x                       |  LML**   |
+| *Learning analytics rapportage*            | x                       |  MML**   |
 | *Nieuws-item*                                | [NewsItems](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/news-items)               | LLO |
