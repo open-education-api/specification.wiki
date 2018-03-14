@@ -45,4 +45,4 @@ O = openbaar
 | *Learning analytics rapportage*            | x                       |  MML*   |
 | *Nieuws-item*                                | [NewsItems](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/news-items)               | LLO |
 
-* Deze classificering is gedaan op basis van de analgie tussen een leer activiteit zonder toetsing (analyse van hoogover gegevens over een cursus die niet naar een persoon herleidbaar zijn)
+* Deze classificering is gedaan op basis van de analgie tussen een leeractiviteit zonder toetsing en de gegevens over het gebruik van deze leeractiviteit (analyse van hoogover gegevens over een leeractiviteit die niet naar een persoon herleidbaar zijn)
