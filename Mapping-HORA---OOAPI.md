@@ -37,7 +37,7 @@ O = openbaar
 | Evenement                                  | [NewsItems](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/news-items)               | LLO |
 | [Inzetplanning](https://www.wikixl.nl/wiki/hora/index.php/Inzetplanning)                              | x                       |  LML   |
 | [Ruimte](https://www.wikixl.nl/wiki/hora/index.php/Ruimte) | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
-| [Voorwerp](https://www.wikixl.nl/wiki/hora/index.php/Voorwerp)   | [Rooms](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/rooms)                   | MLM |
+| [Voorwerp](https://www.wikixl.nl/wiki/hora/index.php/Voorwerp)   | x                  | MLM |
 | [Gebouw](https://www.wikixl.nl/wiki/hora/index.php/Gebouw)                                     | [Buildings](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/buildings)               | MML |
 | [Rooster](https://www.wikixl.nl/wiki/hora/index.php/Rooster)                                    | [Schedules](https://rawgit.com/open-education-api/specification/v2/docs.html#tag/schedules)               | HML |
 | [Content / Onderwijsmateriaal / Leermateriaal](https://www.wikixl.nl/wiki/hora/index.php/Onderwijsmateriaal)               | x                       |   MML  |
