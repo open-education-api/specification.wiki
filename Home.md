@@ -4,5 +4,5 @@ Welcome to the OOAPI specification wiki!
 * [Datamodel OOAPI v2](https://github.com/open-education-api/specification/wiki/Datamodel-OOAPI)
 * [Datamodel OOAPI v3](https://github.com/open-education-api/specification/wiki/Datamodel-OOAPI-v3)
 
-![OOAPI datamodel](https://github.com/open-education-api/specification/blob/v2/OOAPI_model.jpg)
+![OOAPI datamodel](https://github.com/open-education-api/specification/blob/v3/OOAPI_model_v3.png)
 
