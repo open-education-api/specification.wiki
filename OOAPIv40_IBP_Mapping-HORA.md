@@ -1,0 +1,77 @@
+# Mapping OOAPI 4.0 to BIV 
+
+CIA (or in Dutch BIV) classifications help institutions to choose proper measures to secure and optimise systems that have been classified. CIA is an acronym for Confidentiality, integrity and availability. More information on CIA/BIV can be found [here](https://nl.wikipedia.org/wiki/BIV-classificatie)
+
+Mapping the OOAPI enpoints to CIA classifications is usually done by institutions themselves since they are in the best position to assess impact regarding for instance availability issues. The mapping in this document helps institutions to get a general overview of the objects within the specification and their preliminary CIA classification. The objects and specifically the end points in question are [OOAPI endpoints](https://open-education-api.github.io/specification/v4/docs.html). To make a preliminary CIA classification we have chosen to map the end points to [HORA](https://www.wikixl.nl/wiki/hora/index.php/Hoofdpagina). This is done by mapping the OOAPI objecten to HORA company objects. These HORA company objects already have a CIA consensus from architects at the educational institutions. 
+
+The OOAPI objects are:
+![OOAPI objects and their relationships in a schema](https://github.com/open-education-api/specification/blob/master/v4/OOAPI_model_v4.png?raw=true)
+
+|OOAPI object                           |OOAPI endpoint                         | description                    |
+|---------------------------------------|---------------------------------------|--------------------------------|
+|service                                | "/"                                   | The service additional metadata needed to make the OOAPI fit for this organization.|
+|organizations                          | "/organizations"                      | The organizations that are responsible for the execution and recognition of education.|
+|organizationRelations                  | "/organizations"                      | The relations between different organizations mainly parent-child relations or indication of root.|
+|educations                             | "/programs" "/courses" "/components"  | A genaralization object that is used mainly for aggregating shared information across programs, courses and components.|
+|programs                               | "/programs"                           | A coherent set of educational courses, aimed at the realization of competences or objectives in the field of knowledge, insight, attitudes and skills that the person who completes the program must have.|
+|programRelations                       | "/programs"                           | The relations between different programs mainly parent-child relations or indicaiton of root.|
+|courses                                | "/courses"                           | A coherent set of educational components, aimed at the realization of competences or objectives in the field of knowledge, insight, attitudes and skills that the person who completes the course must have.|
+|components                             | "/componenten"                           | Educational components, aimed at the realization of competences or objectives in the field of knowledge, insight, attitudes and skills that the person who completes the component must have.|
+|educationOfferings                     | "/offerings"  | A genaralization object that is used mainly for aggregating shared information on the offerings of programs, courses and components. Offerings have a global timeframe, or academicSession, e.g. a period to which students can enroll|
+|programOfferings                       | "/offerings"  | An offering of a specific program in a academicSession|
+|courseOfferings                        | "/offerings"  | An offering of a specific course in a academicSession|
+|componentOfferings                     | "/offerings"  | An offering of a specific component in a academicSession|
+|academicSessions                       | "/academicsessions"  | The academic sessions provides information about the different time periods a program, course or component (education) can be offered|
+|offeringAssociations                   | "/associations"  | An offeringAssociation provides the information regarding the association between an offering (of type program, course or component) and a person (e.g. students, lecturers, etc).|
+|rooms                                  | "/rooms"  | Rooms are part of a building where an activity can take place. Including detail information on the resources available, number of seats, etc. (Updated continuously)
+|buildings                              | "/buildings"  | Building that is currently used by the organization. Including all location details.
+|newsfeeds                              | "/news-feeds"  | Clustering of news items usually based on a specific topic.
+|newsitems                              | "/news-items"  | Text which used to inform readers about events which are considered newsworthy or important. These news items are messages usually clustered in a feed regarding a specific topic.
+
+
+The HORA objects for education and education support are:
+
+![HORA company objects and their relationships in a schema](.\HORA2_onderwijsobjecten_wiki.png)
+
+
+A CIA (or BIV) is a triad of 
+- Confidentiality
+- Integrity
+- Availability
+
+
+These different triads are then classified as:
+- H = high
+- M = medium,
+- L = low,
+- P = publicly available  
+
+
+
+| Data element                           |                         | Security |
+|--------------------------------------------|--------------------------------|-----|
+|OOAPI object                           |Maps to HORA object                | HORA CIA*                    |
+|service                                | x (could be part of Institute: "Instelling" )                                    | LLL |
+|organizations                          | Organization "Organisatie"            | LLL |
+|organizationRelations                  | Organization "Organisatie"            | LLL |
+|educations                             | Study, Program, Minor, Unit of study: "Opleiding, Onderwijsprogramma, Minor, Onderwijseenheid" | LHM |
+|programs                               | Study, Program "Opleiding, Onderwijsprogramma"                           | LHM |
+|programRelations                       | x (could be part of Study, Program, Minor, Unit of study: "Opleiding, Onderwijsprogramma, Minor, Onderwijseenheid")                          | LHM |
+|courses                                | Unit of study "Onderwijseenheid" | PHM |
+|components                             | Learning activity, Test activity "Leeractiviteit, toetsactiviteit"                           | LHM |
+|educationOfferings                     | Exam program, Unit of study implementation, Study activity "Examenprogramma, Onderwijseenheiduitvoering, Onderwijsactiviteit" | LHM |
+|programOfferings                       | Exam program "Examenprogramma"  | LHM |
+|courseOfferings                        | Educational Unit Execution "Onderwijseenheiduitvoering"  | PHM |
+|componentOfferings                     | Educational Activity "Onderwijsactiviteit"  | LMM |
+|academicSessions                       | x (could be part of Exam program, Unit of study implementation, Study activity "Examenprogramma, Onderwijseenheiduitvoering, Onderwijsactiviteit")                           | LHM |
+|offeringAssociations                   | Unit of study participation, Study Activity  "Onderwijseenheiddeelname, Deelnemeractiviteit"  | HMM |
+|rooms                                  | Room: "Ruimte"   | MLM |
+|buildings                              | Building: "Gebouw"  | LMM |
+|newsfeeds                              | x (could be cluster of Notification: "Melding")  | LLL |
+|newsitems                              | Melding: "Notification"  | LLL |
+
+<br>
+<br>
+
+\* When a OOAPI objects maps to more than one HORA object the CIA classification is based on the highes values of the joint objects, eg if CIA for object one is LLH and for object two is HLL, the combined CIA classification results in HLH
+
