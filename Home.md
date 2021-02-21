@@ -1,6 +1,6 @@
 # Welcome to the OOAPI specification wiki!
 
-A general overview of the rationale behind the specification and how the specification relates to other elements is provide using the ROSA scan structure:
+A general overview of the rationale behind the specification and how the specification relates to other elements is provided using the ROSA scan structure:
 
 * [Doel](./OOAPIv40_purpose.md)
 * [Werkingsgebied](./OOAPIv40_implementations.md)
