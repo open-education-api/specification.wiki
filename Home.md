@@ -10,7 +10,7 @@ A general overview of the rationale behind the specification and how the specifi
 * [IAA](./OOAPIv40_IAA)
 * [Gegevensuitwisseling in de keten](./OOAPIv40_dataexchange)
 * [Governance](./OOAPIv40_governancev2)
-* Ketenprocessen
+* [Ketenprocessen](./OOAPIv40_supplychain)
 * [Zeggenschappen](./OOAPIv40_data-ownership_zeggenschappen)
 * [Referentiecomponenten en applicaties](./OOAPIv40_references)
 
