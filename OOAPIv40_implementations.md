@@ -7,6 +7,6 @@ The working group is also open for other members of other educational sectors.
 
 Due to the scope of SURF these sectors are now limited to intermediate vocational education and Higher education (MBO/HBO, WO en UMC's). For other sectors to join the governance of the workgroup would need to be updated.
 
-![OOAPI positioning in supra-sectoral domains.](.\OOAPIv40_sector_mapping.png)
+![OOAPI positioning in supra-sectoral domains.](https://github.com/open-education-api/specification/wiki/OOAPIv40_sector_mapping.png)
 
 

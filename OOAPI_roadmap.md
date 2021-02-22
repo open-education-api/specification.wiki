@@ -7,4 +7,4 @@ The current version of OOAPI only supports the first use case of providing web/m
 Not all uses cases can be supported at once. 
 Added to the different use cases the workgroup has been asked to provide write support for some endpoints. Currently the OOAPI only supports GET requests. In the near future POST will also be supported. 
 
-A detailed list of current issues and requests can be found in de issues and pull request overview on this GIT repository.
+A detailed list of current issues and requests can be found in de [issues](https://github.com/open-education-api/specification/issues) and [pull request overview](https://github.com/open-education-api/specification/pulls) on this GIT repository.
