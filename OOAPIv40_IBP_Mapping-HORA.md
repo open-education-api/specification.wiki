@@ -46,7 +46,7 @@ This document helps institutions to get a general overview of the objects within
 
 ## The HORA objects for education and education support
 
-![HORA company objects and their relationships in a schema](.\HORA2_onderwijsobjecten_wiki.png)
+![HORA company objects and their relationships in a schema](https://github.com/open-education-api/specification/wiki/HORA2_onderwijsobjecten_wiki.png)
 
 
 ## CIA and BIV
@@ -88,8 +88,8 @@ These three elements of the trias are then classified in 4 different levels:
 |newsfeeds                              | x (could be cluster of Notification: "Melding")  | LLL | LLL |
 |newsitems                              | Melding: "Notification"  | LLL | LLL |
 
-<br>
-<br>
+<br/>
+<br/>
 
 \* When a OOAPI objects maps to more than one HORA object the CIA classification is based on the highes values of the joint objects, eg if CIA for object one is LLH and for object two is HLL, the combined CIA classification results in HLH
 

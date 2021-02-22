@@ -19,11 +19,7 @@ A general overview of the rationale behind the specification and how the specifi
 ## Roadmap
 
 * Git issues (v4.1)
-<<<<<<< HEAD
 * [General](./OOAPI_roadmap)
-=======
-* [General](./OOAPI_roadmap.md)
->>>>>>> 4bc0919d886a506fa2db8123836cd0f1b3a3119a
 
 ## Older models
 Previous models and an overview of the current object model can be found in the links and image below:

@@ -4,7 +4,7 @@ Even though the name Open Education API would suggest all data provided by an AP
 
 A usual implementation of OOAPI exposes internal (data) service endpoints for external consumption. This can be either through additional aggregation, eg. OOAPI gateway, or directly form the OOAPI endpoints form institutions (e.g. University of Leiden, or inHolland). The next figure provides an overview of components that are usually used.
 
-![OOAPI components to provide access to API endpoints](OOAPIv40_components_IAA.png)
+![OOAPI components to provide access to API endpoints](https://github.com/open-education-api/specification/wiki/OOAPIv40_components_IAA.png)
 
 
 ## Minimal level of classification
