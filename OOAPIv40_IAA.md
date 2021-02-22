@@ -7,11 +7,19 @@ A usual implementation of OOAPI exposes internal (data) service endpoints for ex
 ![OOAPI components to provide access to API endpoints](OOAPIv40_components_IAA.png)
 
 
+## Minimal level of classification
 Since the current OOAPIv40 implementation only provides information on a REST API, based on the [open API specification 3.0](https://swagger.io/specification/). We suggest API endpoints that have CIA scores above 'LLL' to implement security measures for accessing the endpoints. The types of security measures would depend on the sensitivity of the types of data exposed by the endpoint.
 
-For handling identification and authentication either internal or external OIDC services are suggested. OIDC allows Clients to verify the identity of the End-User based on the authentication performed by an Authorization Server, as well as to obtain basic profile information about the End-User in an interoperable and REST-like manner. More information on OIDC and OIDC flows can be found on the [OIDC website](https://openid.net/connect/)
+<br/>
+
+## Internet standards for Identification and authentication 
+For handling identification and authentication either internal or external OIDC services are suggested. OIDC allows clients to verify the identity of the End-User based on the authentication performed by an Authorization Server, as well as to obtain basic profile information about the End-User in an interoperable and REST-like manner. More information on OIDC and OIDC flows can be found on the [OIDC website](https://openid.net/connect/)
 
 [SURFConext also provides OIDC](https://wiki.surfnet.nl/display/surfconextdev/OpenID+Connect+basics). The OpenID Connect authentication flow supported by SURFconext can be found in the [SURFConext wiki](https://wiki.surfnet.nl/display/surfconextdev/OpenID+Connect+authentication+flow)
+
+</br>
+
+## Authorization at multiple levels
 
 For handling authorization this is usually either business rule based which would be handled in the data services themselves or in the API manager when rules pertain to: 
 * device

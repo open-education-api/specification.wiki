@@ -6,7 +6,7 @@ A general overview of the rationale behind the specification and how the specifi
 * [Werkingsgebied](./OOAPIv40_implementations.md)
 * [Toepassingsgebied](./OOAPIv40_scope.md)
 * Bovensectorale samenwerking
-* [IBP (inclusief mapping OOAPI op HORA voor BIV)](./OOAPIv40_IBP_Mapping-HORA.md) nog verder uitwerken
+* [IBP (inclusief mapping OOAPI op HORA voor BIV)](./OOAPIv40_IBP_Mapping-HORA.md)
 * [IAA](./OOAPIv40_IAA.md)
 * [Gegevensuitwisseling in de keten](./OOAPIv40_dataexchange.md)
 * [Governance](./OOAPIv40_governancev2.md)
@@ -15,6 +15,11 @@ A general overview of the rationale behind the specification and how the specifi
 * [Referentiecomponenten en applicaties](./OOAPIv40_references.md)
 
 </br>
+
+## Roadmap
+
+* Git issues (v4.1)
+* General
 
 ## Older models
 Previous models and an overview of the current object model can be found in the links and image below:

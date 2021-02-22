@@ -1,12 +1,26 @@
 # Mapping OOAPI 4.0 to BIV 
 
+## CIA and BIV
 CIA (or in Dutch BIV) classifications help institutions to choose proper measures to secure and optimise systems that have been classified. CIA is an acronym for Confidentiality, integrity and availability. More information on CIA/BIV can be found [here](https://nl.wikipedia.org/wiki/BIV-classificatie)
 
-Mapping the OOAPI enpoints to CIA classifications is usually done by institutions themselves since they are in the best position to assess impact regarding for instance availability issues. The mapping in this document helps institutions to get a general overview of the objects within the specification and their preliminary CIA classification. The objects and specifically the end points in question are [OOAPI endpoints](https://open-education-api.github.io/specification/v4/docs.html). To make a preliminary CIA classification we have chosen to map the end points to [HORA](https://www.wikixl.nl/wiki/hora/index.php/Hoofdpagina). This is done by mapping the OOAPI objecten to HORA company objects. These HORA company objects already have a CIA consensus from architects at the educational institutions. 
+</br>
 
-The OOAPI objects are:
+## Institutions in the lead 
+Determining the CIA classification of an OOAPI endpoint is usually done by institutions themselves since they are in the best position to assess impact regarding for instance availability issues. 
+
+</br>
+
+## Classification through matching
+This document helps institutions to get a general overview of the objects within the specification and their preliminary CIA classification. The objects and specifically the end points in question are [OOAPI endpoints](https://open-education-api.github.io/specification/v4/docs.html). To make a preliminary CIA classification we have chosen to map the endpoints to [HORA](https://www.wikixl.nl/wiki/hora/index.php/Hoofdpagina). This is done by mapping the OOAPI objects to HORA company objects. These HORA company objects already have a CIA consensus from architects at the educational institutions. 
+
+<br/>
+
+## The OOAPI objects
 ![OOAPI objects and their relationships in a schema](https://github.com/open-education-api/specification/blob/master/v4/OOAPI_model_v4.png?raw=true)
 
+<br/>
+
+## Description of the objects
 |OOAPI object                           |OOAPI endpoint                         | description                    |
 |---------------------------------------|---------------------------------------|--------------------------------|
 |service                                | "/"                                   | The service additional metadata needed to make the OOAPI fit for this organization.|
@@ -28,47 +42,51 @@ The OOAPI objects are:
 |newsfeeds                              | "/news-feeds"  | Clustering of news items usually based on a specific topic.
 |newsitems                              | "/news-items"  | Text which used to inform readers about events which are considered newsworthy or important. These news items are messages usually clustered in a feed regarding a specific topic.
 
+<br/>
 
-The HORA objects for education and education support are:
+## The HORA objects for education and education support
 
 ![HORA company objects and their relationships in a schema](.\HORA2_onderwijsobjecten_wiki.png)
 
 
-A CIA (or BIV) is a triad of 
+## CIA and BIV
+CIA (or BIV) is a triad of 
 - Confidentiality
 - Integrity
 - Availability
 
 
-These different triads are then classified as:
+These three elements of the trias are then classified in 4 different levels:
 - H = high
 - M = medium,
 - L = low,
 - P = publicly available  
 
+<br/>
 
+## Overview of OOAPI enpoints and their classification
 
-| Data element                           |                         | Security |
-|--------------------------------------------|--------------------------------|-----|
-|OOAPI object                           |Maps to HORA object                | HORA CIA*                    |
-|service                                | x (could be part of Institute: "Instelling" )                                    | LLL |
-|organizations                          | Organization "Organisatie"            | LLL |
-|organizationRelations                  | Organization "Organisatie"            | LLL |
-|educations                             | Study, Program, Minor, Unit of study: "Opleiding, Onderwijsprogramma, Minor, Onderwijseenheid" | LHM |
-|programs                               | Study, Program "Opleiding, Onderwijsprogramma"                           | LHM |
-|programRelations                       | x (could be part of Study, Program, Minor, Unit of study: "Opleiding, Onderwijsprogramma, Minor, Onderwijseenheid")                          | LHM |
-|courses                                | Unit of study "Onderwijseenheid" | PHM |
-|components                             | Learning activity, Test activity "Leeractiviteit, toetsactiviteit"                           | LHM |
-|educationOfferings                     | Exam program, Unit of study implementation, Study activity "Examenprogramma, Onderwijseenheiduitvoering, Onderwijsactiviteit" | LHM |
-|programOfferings                       | Exam program "Examenprogramma"  | LHM |
-|courseOfferings                        | Educational Unit Execution "Onderwijseenheiduitvoering"  | PHM |
-|componentOfferings                     | Educational Activity "Onderwijsactiviteit"  | LMM |
-|academicSessions                       | x (could be part of Exam program, Unit of study implementation, Study activity "Examenprogramma, Onderwijseenheiduitvoering, Onderwijsactiviteit")                           | LHM |
-|offeringAssociations                   | Unit of study participation, Study Activity  "Onderwijseenheiddeelname, Deelnemeractiviteit"  | HMM |
-|rooms                                  | Room: "Ruimte"   | MLM |
-|buildings                              | Building: "Gebouw"  | LMM |
-|newsfeeds                              | x (could be cluster of Notification: "Melding")  | LLL |
-|newsitems                              | Melding: "Notification"  | LLL |
+| Data element                           |                         | Security | Security |
+|--------------------------------------------|--------------------------------|-----|-----|
+|OOAPI object                           |Maps to HORA object                | HORA CIA*    | HORA BIV
+|service                                | x (could be part of Institute: "Instelling" )                                    | LLL | LLL |
+|organizations                          | Organization "Organisatie"            | LLL | LLL |
+|organizationRelations                  | Organization "Organisatie"            | LLL | LLL |
+|educations                             | Study, Program, Minor, Unit of study: "Opleiding, Onderwijsprogramma, Minor, Onderwijseenheid" | LHM | MHL |
+|programs                               | Study, Program "Opleiding, Onderwijsprogramma"                           | LHM | MHL |
+|programRelations                       | x (could be part of Study, Program, Minor, Unit of study: "Opleiding, Onderwijsprogramma, Minor, Onderwijseenheid")                          | LHM | MHL |
+|courses                                | Unit of study "Onderwijseenheid" | PHM | MHP |
+|components                             | Learning activity, Test activity "Leeractiviteit, toetsactiviteit"                           | LHM | MHL |
+|educationOfferings                     | Exam program, Unit of study implementation, Study activity "Examenprogramma, Onderwijseenheiduitvoering, Onderwijsactiviteit" | LHM | MHL |
+|programOfferings                       | Exam program "Examenprogramma"  | LHM | MHL |
+|courseOfferings                        | Educational Unit Execution "Onderwijseenheiduitvoering"  | PHM | MHP |
+|componentOfferings                     | Educational Activity "Onderwijsactiviteit"  | LMM | MML |
+|academicSessions                       | x (could be part of Exam program, Unit of study implementation, Study activity "Examenprogramma, Onderwijseenheiduitvoering, Onderwijsactiviteit")                           | LHM | MHL |
+|offeringAssociations                   | Unit of study participation, Study Activity  "Onderwijseenheiddeelname, Deelnemeractiviteit"  | HMM | MMH |
+|rooms                                  | Room: "Ruimte"   | MLM | MLM |
+|buildings                              | Building: "Gebouw"  | LMM | MML |
+|newsfeeds                              | x (could be cluster of Notification: "Melding")  | LLL | LLL |
+|newsitems                              | Melding: "Notification"  | LLL | LLL |
 
 <br>
 <br>
