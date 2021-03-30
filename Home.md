@@ -5,7 +5,7 @@ A general overview of the rationale behind the specification and how the specifi
 * [Doel](./OOAPIv40_purpose)
 * [Werkingsgebied](./OOAPIv40_implementations)
 * [Toepassingsgebied](./OOAPIv40_scope)
-* Bovensectorale samenwerking
+* [Bovensectorale samenwerking](./OOAPIv40_bovensectorale_samenwerking)
 * [IBP (inclusief mapping OOAPI op HORA voor BIV)](./OOAPIv40_IBP_Mapping-HORA)
 * [IAA](./OOAPIv40_IAA)
 * [Gegevensuitwisseling in de keten](./OOAPIv40_dataexchange)
