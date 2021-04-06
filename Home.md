@@ -2,17 +2,17 @@
 
 A general overview of the rationale behind the specification and how the specification relates to other elements is provided using the [ROSA scan structure](https://www.wikixl.nl/wiki/rosa/index.php/ROSA_Architectuurscan):
 
-* [Doel](./OOAPIv40_purpose)
-* [Werkingsgebied](./OOAPIv40_implementations)
-* [Toepassingsgebied](./OOAPIv40_scope)
-* [Bovensectorale samenwerking](./OOAPIv40_bovensectorale_samenwerking)
-* [IBP (inclusief mapping OOAPI op HORA voor BIV)](./OOAPIv40_IBP_Mapping-HORA)
-* [IAA](./OOAPIv40_IAA)
-* [Gegevensuitwisseling in de keten](./OOAPIv40_dataexchange)
-* [Governance](./OOAPIv40_governancev2)
-* [Ketenprocessen](./OOAPIv40_supplychain)
-* [Zeggenschappen](./OOAPIv40_data-ownership_zeggenschappen)
-* [Referentiecomponenten en applicaties](./OOAPIv40_references)
+* [Doel / Purpose](./OOAPIv40_purpose)
+* [Werkingsgebied / Implementations](./OOAPIv40_implementations)
+* [Toepassingsgebied / Scope](./OOAPIv40_scope)
+* [Bovensectorale samenwerking / Cross-sectoral cooperation](./OOAPIv40_bovensectorale_samenwerking)
+* [IBP (inclusief mapping OOAPI op HORA voor BIV) / Confidentiality, Integrity and Availability](./OOAPIv40_IBP_Mapping-HORA)
+* [IAA / Identification, Authentication and Authorization](./OOAPIv40_IAA)
+* [Gegevensuitwisseling in de keten / Data exchange and relations with other specifications](./OOAPIv40_dataexchange)
+* [Governance model](./OOAPIv40_governancev2)
+* [Ketenprocessen / Supply chain](./OOAPIv40_supplychain)
+* [Zeggenschappen / Data ownership](./OOAPIv40_data-ownership_zeggenschappen)
+* [Referentiecomponenten en applicaties / References, implementations and examples](./OOAPIv40_references)
 
 </br>
 
