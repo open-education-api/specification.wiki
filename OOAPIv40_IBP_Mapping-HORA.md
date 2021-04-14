@@ -64,7 +64,7 @@ These three elements of the trias are then classified in 4 different levels:
 
 <br/>
 
-## Overview of OOAPI enpoints and their classification
+## Overview of OOAPI endpoints and their classification
 
 | Data element                           |                         | Security | Security |
 |--------------------------------------------|--------------------------------|-----|-----|
