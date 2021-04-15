@@ -18,7 +18,7 @@ A general overview of the rationale behind the specification and how the specifi
 
 ## Roadmap
 
-* Git issues (v4.1)
+* [Git issues v4.1](https://github.com/open-education-api/specification/issues?q=is%3Aissue+is%3Aopen+label%3Av4.1)
 * [General](./OOAPI_roadmap)
 
 ## Older models
