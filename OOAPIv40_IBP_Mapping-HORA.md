@@ -37,6 +37,7 @@ This document helps institutions to get a general overview of the objects within
 |componentOfferings                     | "/offerings"  | An offering of a specific component in a academicSession|
 |academicSessions                       | "/academicsessions"  | The academic sessions provides information about the different time periods a program, course or component (education) can be offered|
 |offeringAssociations                   | "/associations"  | An offeringAssociation provides the information regarding the association between an offering (of type program, course or component) and a person (e.g. students, lecturers, etc).|
+|persons                   | "/persons"  | A person that has a relationship with this institution |
 |rooms                                  | "/rooms"  | Rooms are part of a building where an activity can take place. Including detail information on the resources available, number of seats, etc. (Updated continuously)
 |buildings                              | "/buildings"  | Building that is currently used by the organization. Including all location details.
 |newsfeeds                              | "/news-feeds"  | Clustering of news items usually based on a specific topic.
@@ -83,6 +84,7 @@ These three elements of the trias are then classified in 4 different levels:
 |componentOfferings                     | Educational Activity "Onderwijsactiviteit"  | LMM | MML |
 |academicSessions                       | x (could be part of Exam program, Unit of study implementation, Study activity "Examenprogramma, Onderwijseenheiduitvoering, Onderwijsactiviteit")                           | LHM | MHL |
 |offeringAssociations                   | Unit of study participation, Study Activity  "Onderwijseenheiddeelname, Deelnemeractiviteit"  | HMM | MMH |
+|persons                   | Pariticpant, Employee  "Individu, Deelnemer, Alumus, Medewerker, Contact"  | HHM | MHH |
 |rooms                                  | Room: "Ruimte"   | MLM | MLM |
 |buildings                              | Building: "Gebouw"  | LMM | MML |
 |newsfeeds                              | x (could be cluster of Notification: "Melding")  | LLL | LLL |
