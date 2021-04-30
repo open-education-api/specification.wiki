@@ -17,3 +17,15 @@ These matches are:
 * Implementation of the ECTS guidelines and mapping of these elements can be found [here](https://github.com/open-education-api/specification/wiki/OOAPIv40_ECTS_course_catalogue_elementen.xlsx)
 * Comparisons between HOVI v2 and OOAPI v4 can be found [here](https://github.com/open-education-api/specification/wiki/Vergelijking_HOVI_API_v2_OOAPIv4.docx) and [here](https://github.com/open-education-api/specification/wiki/Vergelijking_HOVI_API_v2_OOAPIv4_veldniveau.xlsx)
 * A comparison between RIO HO (underdevelopment at dec 2020) and OOAPI v4 can be found [here](https://github.com/open-education-api/specification/wiki/Vergelijking_OOAPIv4_en_RIO.docx)
+
+</br>
+
+## Link with policies and other standards:
+</br>
+
+The development of the OOAPI has also been influenced by existing standards and regulations based on the Dutch [comply or explain / pas toe of leg uit list](https://www.forumstandaardisatie.nl/open-standaarden/verplicht). For the development the ["digikoppeling"](https://www.logius.nl/diensten/digikoppeling/documentatie) has been used as a guideline. For the development the following elements were taken into account:
+* [Digikoppeling Restful API Profiel](https://publicatie.centrumvoorstandaarden.nl/dk/restapi/)
+* [REST-API Design Rules (Nederlandse API Strategie IIa) 1.0](https://publicatie.centrumvoorstandaarden.nl/api/adr/)
+    * Deviation: endpoint (API-04) and documentation (API-017) language English. This was chosen due to the international context in which HE institutions operate 
+
+
